@@ -1,0 +1,22 @@
+# PDF Chatbot — Python dependencies
+# Install: pip install -r requirements.txt
+#
+# Also required (not pip-installable):
+#   Ollama  →  https://ollama.com
+#   ollama pull qwen3:embedding
+#   ollama pull llama3.2:1b
+
+streamlit>=1.40.0
+
+# LangChain ecosystem
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-ollama>=0.2.0
+langchain-qdrant>=0.2.0
+
+# Vector DB client
+qdrant-client>=1.9.0
+
+# PDF parsing (used internally by PyPDFLoader)
+pypdf>=4.0.0
